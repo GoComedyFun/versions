@@ -1,10 +1,10 @@
 {
-  "Dj_Fun": {
-    "version": "3.0.0",
+  "Login_Fun": {
+    "version": "3.0.2",
     "lien": "https://portal.cfx.re/"
   },
-  "Login_Fun": {
-    "version": "3.0.1",
+  "Dj_Fun": {
+    "version": "3.0.0",
     "lien": "https://portal.cfx.re/"
   },
   "Service_Fun": {
